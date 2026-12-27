@@ -1,4 +1,22 @@
-*.docx 
-*.pdf 
-.idea/ 
-.vscode/ 
+# --- IDE & OS (IntelliJ, VS Code, etc.) ---
+.idea/
+*.iml
+*.iws
+*.ipr
+.vscode/
+.DS_Store
+
+# --- Java / Maven / Spring Boot ---
+HELP.md
+target/
+build/
+.mvn/wrapper/maven-wrapper.jar
+!**/src/main/**/target/
+!**/src/test/**/target/
+!**/src/main/**/build/
+!**/src/test/**/build/
+
+# --- Fichiers personnels & Secrets ---
+*.docx
+*.pdf
+application-local.properties
